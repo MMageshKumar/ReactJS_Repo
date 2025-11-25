@@ -1,0 +1,21 @@
+<h1>Welcome to the Number Guess game</h1>
+<input type="text" placeholder="Enter a number" id="inputId">
+<button onclick="tiktok()">check</button>
+<p id="summa">Result</p>
+
+<script>
+function tiktok() {
+var one = Math.random();
+var randomNumber = Math.floor((one*10)+1);
+// var givenNumber= Number(document.getElementById("inputId").value); (We can use like this also)
+var givenNumber= document.getElementById("inputId");
+
+    if(givenNumber == randomNumber){
+        randomNumber = "Your Entered number is correct "+ randomNumber; 
+document.getElementById("summa").textContent = randomNumber;
+    } else{
+        randomNumber = "Your Entered number is wrong "+ randomNumber; 
+        document.getElementById("summa").textContent = randomNumber;
+    }
+}
+</script>

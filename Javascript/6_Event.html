@@ -1,0 +1,15 @@
+<button onclick="Punch(event)">John</button>
+<button onclick="Punch(event)">Felix</button>
+<button onclick="Punch(event)">Antony</button>
+<button onclick="Punch(event)">Cena</button>
+
+<h1 id="name">Name</h1>
+
+<script>
+
+function Punch(event){
+    console.log(event);
+
+    document.getElementById("name").textContent = event.target.textContent;
+}
+</script>

@@ -1,0 +1,53 @@
+<!-- https://www.youtube.com/watch?v=YJsqKbqgpEY -->
+ <!-- Responsive Web with Meta's Media Query, Flex and *Float  -->
+
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <style>
+.Lingam{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.Sathya{
+    background-color: Blue;
+    margin: 5px;
+    height: 100px;
+
+    flex-basis: 20%;
+}
+
+@media  screen and (max-width: 600px) {
+    .Sathya{
+        background-color: black;
+    margin: 5px;
+    height: 100px;
+        flex-basis: 40%;
+    }
+ }
+
+
+ .Rani{
+    background-color: green;
+    width: 100px;
+    height: 100px;
+    float:left
+ }
+
+ @media  screen and (max-width: 600px) {
+    .Rani{
+    float: none;
+    }
+ }
+ </style>
+
+ <div class="Lingam">
+    <div class="Sathya"></div>
+    <div class="Sathya"></div>
+    <div class="Sathya"></div>
+    <div class="Sathya"></div>
+ </div>
+
+ <div>
+    <div class="Rani"></div>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. In itaque recusandae beatae sequi magnam nihil veniam quis nisi, dignissimos eveniet dicta corporis asperiores quaerat vel praesentium minima necessitatibus tenetur minus voluptatem ratione voluptatibus! Est optio atque non provident, eos blanditiis quisquam doloremque magni nihil beatae? In pariatur dolore debitis totam.</p>
+ </div>

@@ -1,0 +1,11 @@
+<button onclick="One()">Click to create Element</button>
+<div id="divi"></div>
+
+<script>
+    function One(){
+var NewH1Element = document.createElement("h1");
+NewH1Element.textContent = "Hello";
+
+document.getElementById("divi").append(NewH1Element);
+    }
+</script>

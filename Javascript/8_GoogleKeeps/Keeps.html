@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keep Notes</title>
+
+    <link rel="stylesheet" href="Keeps.css">
+
+    <!-- Google fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Navigation bar -->
+    <div class="GK_div">
+        <h1>Google Keep</h1>
+    </div>
+
+    <!-- pages -->
+    <div class="All-Containers">
+        <div class="container">
+        <h2>Pulsar 125 Grey</h2>
+        <h4>Maintenance Notes</h4>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo ducimus vero ipsam, quis nam, qui distinctio animi maiores in deserunt mollitia obcaecati ex cumque voluptas sunt illo ab, cum praesentium.</p>
+    <button onclick="DeleteButtonS(event)" class="deleteButton">Delete</button>
+         </div>
+    </div>
+
+    <!-- add button -->
+    <div class="ai">
+        <button>+</button>
+    </div>
+
+    <!-- backGround dimmer for pop-ip -->
+    <div class="overlay" id="overlayId"></div>
+
+    <!-- Pop-up -->
+    <div class="pop-up">
+        <h2>Enter your's</h2>
+        <form>
+            <td><input id="TitleId" type="text" placeholder="Give a Title"></td>
+            <td><input id="SubTitleId" type="text" placeholder="Give a Sub Title"></td>
+            <td><textarea name="text" id="textAreaId" placeholder="Describe something"></textarea></td>
+            <button id="addButtonId">Add</button>
+            <button id="cancelButton">Cancel</button>
+        </form>
+    </div>
+     
+</body>
+<script src="Keeps.js"></script>
+</html>

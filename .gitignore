@@ -1,0 +1,16 @@
+# ------------------------------------
+# Node.js and NPM Files
+# ------------------------------------
+# Dependency directories
+/node_modules
+/React/node_modules
+
+# Log files
+npm-debug.log
+.npm/
+.yarn-integrity
+
+# Build and IDE files
+/dist
+/build
+.idea/

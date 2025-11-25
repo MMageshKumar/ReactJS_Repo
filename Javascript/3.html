@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+    <input id="one" type="number"  placeholder="Give second number"> <br>
+    <input id="two" type="number" placeholder="Give First number"> <br>
+
+    <button onclick="addOne()">Click To Add</button>
+</body>
+
+
+<script>
+function addOne(){
+ var  a = Number(document.getElementById("one").value);
+ var  b = Number(document.getElementById("two").value);
+ var Total= a+b;
+   console.log(Total);
+
+   document.getElementById("result").textContent = Total;
+}
+</script>
+
+<h1 id="result">Result</h1>
+</html>
